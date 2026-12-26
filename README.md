@@ -74,24 +74,33 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+Nessa etapa, serviu para testar as capacidades e apresentação do Agent:
+
+<img width="987" height="627" alt="image" src="https://github.com/user-attachments/assets/95f5d5e5-574c-417d-b62d-aa3832707118" />
 
 ### Estudar
 
-_Cole o print da explicação._
+Nessa etapa de aprendizado, serviu para verificar e fazer analogias, e comparações sobre a capacidade entre Chatbots e Agents:
+
+<img width="1008" height="737" alt="image" src="https://github.com/user-attachments/assets/94adc9ef-2593-495b-9f9d-49fd201daa54" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+Nessa Etapa, foi observado a capacidade que o Agent tem de auxiliar e destravar aprendizados:
+
+<img width="972" height="638" alt="image" src="https://github.com/user-attachments/assets/061756db-0cf1-4bc3-82df-62fa978e7655" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+Nessa etapa, verificamos a capacidade que criar como exemplo planos de estudo:
+
+<img width="956" height="690" alt="image" src="https://github.com/user-attachments/assets/e49fb952-3189-48f0-9dcc-9324fbde4dc1" />
+<img width="917" height="282" alt="image" src="https://github.com/user-attachments/assets/2d4e9a14-f10a-4033-9e71-9911e8a76f6e" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Aprendizado incrível, didático de fácil absorção. 
